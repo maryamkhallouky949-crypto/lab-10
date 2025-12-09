@@ -1,0 +1,2 @@
+Que renvoie A[:-1] ?A[:-1]
+Que renvoie A[-3:] ?A[-3:]
